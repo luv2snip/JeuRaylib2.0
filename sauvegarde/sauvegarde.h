@@ -1,0 +1,8 @@
+//
+// Created by alexa on 19/12/2025.
+//
+
+#ifndef RAYLIB_BASE_SAUVEGARDE_H
+#define RAYLIB_BASE_SAUVEGARDE_H
+
+#endif //RAYLIB_BASE_SAUVEGARDE_H
